@@ -1,4 +1,4 @@
-## 0.1.0
+## 0.1.0 - 0.1.1
 
 - Kotlin plugin with Pigeon and the Clover Android SDK 343, through Gradle.
 - `CloverReceipt` with text, columns, lines, feed, QR Code, barcodes and images.

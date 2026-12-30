@@ -1,6 +1,6 @@
 name: clover_printer
 description: "Receipt printer plugin for Clover terminals: text, columns, QR Code, barcodes, images, live status and safe behavior on non-Clover devices."
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/brasizza/clover_printer
 repository: https://github.com/brasizza/clover_printer.git
 issue_tracker: https://github.com/brasizza/clover_printer/issues

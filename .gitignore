@@ -31,3 +31,6 @@ migrate_working_dir/
 .flutter-plugins-dependencies
 /build/
 /coverage/
+
+# Internal notes, kept out of git and of the published package
+/BLUEPRINT.md

@@ -1,11 +1,8 @@
 # clover_printer
 
-[English](README.md) | **Português**
+[🇺🇸 English](README.md) · 🇧🇷 **Português**
 
 Impressora dos terminais Clover no Flutter. Android, Kotlin e Pigeon.
-
-> Em desenvolvimento. Ainda não foi testado em um Clover físico. Veja o
-> [BLUEPRINT.md](BLUEPRINT.md) para as próximas fases.
 
 ## Uso
 

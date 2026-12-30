@@ -1,10 +1,8 @@
 # clover_printer
 
-**English** | [Português](README.pt-BR.md)
+🇺🇸 **English** · [🇧🇷 Português](README.pt-BR.md)
 
 Flutter plugin for the receipt printer of Clover terminals. Android, Kotlin and Pigeon.
-
-> Under development. Not yet tested on a physical Clover device.
 
 ## Usage
 
