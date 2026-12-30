@@ -1,0 +1,25 @@
+name: clover_printer
+description: "Receipt printer plugin for Clover terminals: text, columns, QR Code, barcodes, images, live status and safe behavior on non-Clover devices."
+version: 0.1.0-dev.1
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  pigeon: 32.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: br.com.brasizza.marcus.clover_printer
+        pluginClass: CloverPrinterPlugin

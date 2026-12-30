@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Android 11+ esconde outros apps. Sem isto, os serviços da Clover podem não ser
+         encontrados. Em aparelhos que não são Clover, não tem efeito. -->
+    <queries>
+        <package android:name="com.clover.engine" />
+        <provider android:authorities="com.clover.printjobs" />
+        <provider android:authorities="com.clover.merchants" />
+        <provider android:authorities="com.clover.receiptfiles" />
+        <provider android:authorities="com.clover.receiptfilefactory" />
+    </queries>
+</manifest>
